@@ -1,0 +1,52 @@
+{
+  "expo": {
+    "name": "Business Card Saver",
+    "slug": "business-card-saver",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1a1a2e"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.yourname.businesscardsaver",
+      "infoPlist": {
+        "NSCameraUsageDescription": "This app uses the camera to scan business cards.",
+        "NSLocationWhenInUseUsageDescription": "Location is saved with each business card to remember where you met the person."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#1a1a2e"
+      },
+      "package": "com.yourname.businesscardsaver",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow Business Card Saver to access your camera to scan business cards."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Allow Business Card Saver to use your location to tag where you met this person."
+        }
+      ]
+    ]
+  }
+}
